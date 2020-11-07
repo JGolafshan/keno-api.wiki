@@ -1,4 +1,7 @@
 # Welcome to the KenoAPI wiki!
 ## Jump To:
 
-[General]{}
+[The Unlicense](https://github.com/JGolafshan/KenoAPI/blob/main/LICENSE)
+[The Unlicense](https://github.com/JGolafshan/KenoAPI/blob/main/LICENSE)
+[The Unlicense](https://github.com/JGolafshan/KenoAPI/blob/main/LICENSE)
+[The Unlicense](https://github.com/JGolafshan/KenoAPI/blob/main/LICENSE)
