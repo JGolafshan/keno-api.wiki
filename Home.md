@@ -10,5 +10,5 @@
 * [Live Draw](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#live-draw)
 * [Jackpot](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#jackpot)
 * [Hot and Cold Numbers](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#hot-and-cold-numbers)
-* [Trends](https://github.com/JGolafshan/KenoAPI/blob/main/LICENSE)
-* [Historical Data](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#trends)
+* [Trends](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#trends)
+* [Historical Data](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#historical-data)
