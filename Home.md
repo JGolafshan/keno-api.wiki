@@ -2,7 +2,7 @@
 ## Jump To:
 ### Generial Infomation
 * [Getting Started](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#getting-started)
-* [Initialization](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#initialization)
+* [Example](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#example)
 * [Dev Notes](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#dev-notes)
 
 ### API Functions
