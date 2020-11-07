@@ -1,8 +1,9 @@
 # Welcome to the KenoAPI wiki!
 ## Jump To:
 ### Generial Infomation
-* [Getting Started](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes)
-* [Initialization](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes)
+* [Getting Started](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#getting-started)
+* [Initialization](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#initialization)
+* [Dev Notes](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#dev-notes)
 
 ### API Functions
 * [Game Status](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#game-status)
