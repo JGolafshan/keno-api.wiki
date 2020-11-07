@@ -1,8 +1,21 @@
-# 
+#
 
 ## Game Status
-Gets data about the current and next game
-returns the game number and the time the draw started
+Access to real-time game information.
+
+~~~
+
+nested dictionaries:
+
+current_game
+* Game Number 
+* When the draw started
+
+next_game
+* Game Number 
+* When the draw starts
+
+~~~
 
 ## Live Draw
 
@@ -14,3 +27,4 @@ returns the game number and the time the draw started
 ## Trends
 
 ## Historical Data
+
