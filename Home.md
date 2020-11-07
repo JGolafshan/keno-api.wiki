@@ -1,5 +1,5 @@
 # Welcome to the KenoAPI wiki!
-## Jump To:
+## Shortcuts
 ### Generial Infomation
 * [Getting Started](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#getting-started)
 * [Example](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#example)
