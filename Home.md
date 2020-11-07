@@ -1,1 +1,4 @@
-Welcome to the KenoAPI wiki!
+# Welcome to the KenoAPI wiki!
+## Jump To:
+
+[General]{}
