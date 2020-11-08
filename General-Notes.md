@@ -2,7 +2,7 @@
 The goal of the Keno-API is to be able to retrieve data from the Keno website 
 
 The main features are:
-* Real-time data
+* Real-time Data
 * Download Historial Draw Intervals
  
 ## Getting Started
