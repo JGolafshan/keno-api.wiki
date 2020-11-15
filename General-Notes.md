@@ -15,7 +15,7 @@ Requirements:
 This is a complete script to download hot-cold numbers:
 
 ~~~
-from KenoAPI import KenoAPI
+from keno import keno_app
 
 keno = KenoAPI("NSW") #choose the state you would like you to get data from
 trending_numbers = keno.hot_cold()
@@ -23,9 +23,10 @@ pprint(trending_numbers)
 ~~~
 Output:
 ~~~
-{'cold': [45, 76, 16, 8, 11, 66, 26, 54, 39, 68],
- 'hot': [61, 59, 36, 10, 27, 73, 56, 24, 21, 7],
- 'last_updated': 109}
+{'cold': [35, 64, 38, 41, 37, 43, 58, 80, 16, 27],
+ 'hot': [5, 74, 29, 53, 57, 72, 47, 31, 7, 50],
+ 'last_updated': 44,
+ 'state': 'NSW'}
 ~~~
 
 ## Dev Notes
