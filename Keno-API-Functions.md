@@ -78,7 +78,7 @@ Output:
  'state': 'NSW'}
 ~~~
 ## Hot and Cold Numbers
-Retrieves information about the current and next game
+Retrieves the trending numbers 
 ~~~
 app = keno.RealTime("NSW")
 pprint(app.hot_cold())
