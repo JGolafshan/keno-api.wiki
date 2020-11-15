@@ -6,7 +6,7 @@ The main features are:
 * Download Historial Draw Intervals
  
 ## Getting Started
-`pip install keno-api`
+`pip install kenoAPI`
 
 Requirements:
 * Python 3.6 or higher;
