@@ -3,7 +3,10 @@ The goal of the Keno-API is to be able to retrieve data from the Keno website
 
 The main features are:
 * Real-time Data
-* Download Historial Draw Intervals
+  * Monitor Draws in real-time
+  * Jackpot's
+  * Hot And Cold Numbers
+
  
 ## Getting Started
 `pip install kenoAPI`
