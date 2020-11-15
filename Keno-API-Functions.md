@@ -18,6 +18,7 @@ Output:
 ~~~
 
 ## Live Draw
+Retrieves data from the current draw 
 ~~~
 app = keno.RealTime("NSW")
 pprint(app.live_draw())
@@ -58,6 +59,7 @@ Output:
 
 
 ## Jackpot
+Retrieves MegaMillions(leveraged) and Regular jackpots
 ~~~
 app = keno.RealTime("NSW")
 pprint(app.jackpot())
