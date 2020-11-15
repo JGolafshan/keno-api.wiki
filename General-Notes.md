@@ -17,8 +17,8 @@ This is a complete script to download hot-cold numbers:
 ~~~
 from keno import keno_app
 
-keno = KenoAPI("NSW") #choose the state you would like you to get data from
-trending_numbers = keno.hot_cold()
+app = keno.RealTime("NSW")  # choose the state you would like you to get data from
+trending_numbers = app.hot_cold()
 pprint(trending_numbers)
 ~~~
 Output:
