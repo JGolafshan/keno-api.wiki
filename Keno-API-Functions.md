@@ -91,27 +91,3 @@ Output:
  'last_updated': 98,
  'state': 'NSW'}
 ~~~
-## Trends
-Retrieves draw results from the past 'x' games
-
-~~~
-app = HistoricalData(state="nsw", start_date=None, end_date=None)
-print(app.recent_trends(look_back=10))
-~~~
-
-Output:
-~~~
-   game_number                      time  ball-1  ...  heads  tails  winner
-0          866  2020-11-15T07:41:20.183Z      15  ...      7     13   tails
-1          865  2020-11-15T07:38:40.359Z      75  ...     10     10   evens
-2          864  2020-11-15T07:36:00.220Z      57  ...      7     13   tails
-3          863  2020-11-15T07:33:20.395Z      43  ...     10     10   evens
-4          862  2020-11-15T07:30:40.342Z      60  ...      6     14   tails
-5          861  2020-11-15T07:28:00.344Z      69  ...     11      9   heads
-6          860  2020-11-15T07:25:20.126Z      56  ...      7     13   tails
-7          859  2020-11-15T07:22:40.286Z      17  ...      9     11   tails
-8          858  2020-11-15T07:20:00.185Z      76  ...     11      9   heads
-9          857  2020-11-15T07:17:20.363Z      40  ...     12      8   heads
-~~~
-## Historical Data
-### _**In Development**_
