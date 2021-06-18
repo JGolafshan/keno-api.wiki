@@ -4,8 +4,8 @@
 Retrieves information about the current and next game
 
 ~~~
-app = keno.RealTime("NSW")
-pprint(app.game_status())
+app = keno_app.KenoAPI("NSW")
+print(app.game_status())
 ~~~
 
 Output:
@@ -20,8 +20,8 @@ Output:
 ## Live Draw
 Retrieves data from the current draw 
 ~~~
-app = keno.RealTime("NSW")
-pprint(app.live_draw())
+app = keno_app.KenoAPI("NSW")
+print(app.live_draw())
 ~~~
 
 Output:
@@ -61,8 +61,8 @@ Output:
 ## Jackpot
 Retrieves MegaMillions(leveraged) and Regular jackpots
 ~~~
-app = keno.RealTime("NSW")
-pprint(app.jackpot())
+app = keno_app.KenoAPI("NSW")
+print(app.jackpot())
 ~~~
 
 Output:
@@ -80,8 +80,8 @@ Output:
 ## Hot and Cold Numbers
 Retrieves the trending numbers 
 ~~~
-app = keno.RealTime("NSW")
-pprint(app.hot_cold())
+app = keno_app.KenoAPI("NSW")
+print(app.hot_cold())
 ~~~
 
 Output:
