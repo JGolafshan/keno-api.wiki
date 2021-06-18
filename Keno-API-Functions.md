@@ -1,5 +1,3 @@
-#
-
 ## Game Status
 Retrieves information about the current and next game
 
