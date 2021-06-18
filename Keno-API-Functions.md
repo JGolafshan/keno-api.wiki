@@ -72,6 +72,7 @@ Output:
 ~~~
 
 ## Historical Draws
+Retrieves the past draws from a selected range
 ~~~
 app = keno_app.KenoAPI("NSW")
 print(app.historical_draws("2021-06-01","2021-06-04").head(4))
