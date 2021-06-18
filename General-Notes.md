@@ -33,6 +33,3 @@ Output:
  'last_updated': 44,
  'state': 'NSW'}
 ~~~
-
-## Dev Notes
-The code for getting historical data is a bit frustrating due to the way keno handles historical data. I am currently working on a solution where you select two dates and it retrieves the games in between those dates. this feature will be added as soon as possible, so please be patient. 
