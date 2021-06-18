@@ -70,3 +70,16 @@ Output:
  'last_updated': 98,
  'state': 'NSW'}
 ~~~
+
+## Historial Draws 
+
+
+Output:
+~~~
+ Game_Number                      Closed  Draw_1  Draw_2  Draw_3  Draw_4  Draw_5  Draw_6  Draw_7  Draw_8  Draw_9  Draw_10  Draw_11  Draw_12  Draw_13  Draw_14  Draw_15  Draw_16  Draw_17  Draw_18  Draw_19  Draw_20 Result  Heads  Tails Roulette Bonus
+0          402  2021-05-31 23:58:40.000000      61      53      13      56      14      10      26      23      15       34       62       71       12       60       32       54        1       74       68       76  evens     10     10       21   reg
+1          403  2021-06-01 00:01:20.000000      73      37      79      66      64      54      77      21      70       31       10       72       34       13       57       16       41       15       28       52  tails      9     11       33   reg
+2          404  2021-06-01 00:04:00.000000      33      10      18      69      51      64      34      78       8        1       43        5        7       53       28       68       40       71       38        3  heads     12      8       33   reg
+3          405  2021-06-01 00:06:40.000000      76      55      11      71       5      27      58      16      68       13       54       50       65       28       80       22       49       43       35       38  tails      9     11       36    x2
+
+~~~
