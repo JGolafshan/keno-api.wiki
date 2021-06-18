@@ -71,8 +71,11 @@ Output:
  'state': 'NSW'}
 ~~~
 
-## Historial Draws 
-
+## Historical Draws
+~~~
+app = keno_app.KenoAPI("NSW")
+print(app.historical_draws("2021-06-01","2021-06-04").head(4))
+~~~
 
 Output:
 ~~~
