@@ -6,6 +6,7 @@ The main features are:
   * Monitor Draws in real-time
   * Jackpot's
   * Hot And Cold Numbers
+* Retrieve Historical Draws
 
  
 ## Getting Started
