@@ -10,3 +10,4 @@
 * [Live Draw](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#live-draw)
 * [Jackpot](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#jackpot)
 * [Hot and Cold Numbers](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#hot-and-cold-numbers)
+* [Hot and Cold Numbers](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#hot-and-cold-numbers)
