@@ -8,11 +8,23 @@ print(app.game_status())
 
 Output:
 ~~~
-{'current_game': {'game_number': 714,
-                  'starting_time': '2020-11-15 00:56:00.000000'},
- 'next_game': {'game_number': 715,
-               'starting_time': '2020-11-15 00:58:40.000000'},
- 'state': 'NSW'}
+{'_self': 'https://api-info-nsw.keno.com.au/v2/games/kds?jurisdiction=NSW',
+ '_type': 'application/vnd.tabcorp.keno.kds',
+ 'current__type': 'application/vnd.tabcorp.keno.game.complete',
+ 'current_closed': '2021-07-11T02:01:20.346Z',
+ 'current_draw': [19, 37, 20, 32, 51, 75, 48, 56, 47, 71, 45, 12, 39, 5, 2, 67, 28, 53, 21, 59],
+ 'current_game-number': 630,
+ 'current_receivedCompleteAt': '2021-07-11T02:02:21.717Z',
+ 'current_variants_bonus': 'x3',
+ 'current_variants_heads-or-tails_heads': 10,
+ 'current_variants_heads-or-tails_result': 'evens',
+ 'current_variants_heads-or-tails_tails': 10,
+ 'current_variants_roulette': '19',
+ 'selling__type': 'application/vnd.tabcorp.keno.game.selling',
+ 'selling_closing': '2021-07-11T02:04:00.346Z',
+ 'selling_game-number': 631,
+ 'selling_opened': '2021-07-11T02:01:20.346Z',
+ 'selling_receivedSellingAt': '2021-07-11T02:01:20.346Z'}
 ~~~
 
 ## Live Draw
