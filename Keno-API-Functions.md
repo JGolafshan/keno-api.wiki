@@ -37,16 +37,23 @@ print(app.live_draw())
 
 Output:
 ~~~
-{'bonus': 'x2',
- 'draw_numbers': [16, 63, 52, 2, 75, 3, 43, 39, 36, 79, 7, 9, 45, 73, 11, 40, 34, 26, 27, 76],
- 'game_number': 715,
- 'heads': 12,
- 'is_finished': True,
- 'result': 'heads',
- 'started_at': '2020-11-15 00:58:40.000000',
- 'state': 'NSW',
- 'status': 'complete',
- 'tails': 8}
+{'_self': 'https://api-info-nsw.keno.com.au/v2/games/kds?jurisdiction=NSW',
+ '_type': 'application/vnd.tabcorp.keno.kds',
+ 'current__type': 'application/vnd.tabcorp.keno.game.complete',
+ 'current_closed': '2021-07-11T02:06:40.324Z',
+ 'current_draw': [33, 6, 34, 27, 23, 77, 52, 65, 31, 56, 7, 44, 20, 10, 18, 64, 29, 11, 21, 60],
+ 'current_game-number': 632,
+ 'current_receivedCompleteAt': '2021-07-11T02:07:41.695Z',
+ 'current_variants_bonus': 'reg',
+ 'current_variants_heads-or-tails_heads': 9,
+ 'current_variants_heads-or-tails_result': 'tails',
+ 'current_variants_heads-or-tails_tails': 11,
+ 'current_variants_roulette': '35',
+ 'selling__type': 'application/vnd.tabcorp.keno.game.selling',
+ 'selling_closing': '2021-07-11T02:09:20.324Z',
+ 'selling_game-number': 633,
+ 'selling_opened': '2021-07-11T02:06:40.324Z',
+ 'selling_receivedSellingAt': '2021-07-11T02:06:40.324Z'}
 ~~~
 
 
