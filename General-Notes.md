@@ -28,8 +28,9 @@ print(trending_numbers)
 ~~~
 Output:
 ~~~
-{'cold': [35, 64, 38, 41, 37, 43, 58, 80, 16, 27],
- 'hot': [5, 74, 29, 53, 57, 72, 47, 31, 7, 50],
- 'last_updated': 44,
- 'state': 'NSW'}
+{'_href': ' https://api-info-nsw.keno.com.au/v2/info/hotcold?jurisdiction=NSW',
+ '_type': 'application/vnd.tabcorp.keno.hotcold',
+ 'coldNumbers': [32, 28, 45, 62, 43, 65, 42, 19, 36, 47],
+ 'hotNumbers': [78, 16, 57, 56, 31, 68, 61, 6, 26, 15],
+ 'secondsSinceLastReceived': 20}
 ~~~
