@@ -3,7 +3,8 @@ Retrieves information about the current and next game
 
 ~~~
 app = keno_app.KenoAPI("NSW")
-print(app.game_status())
+game_status = app.game_status()
+print(game_status)
 ~~~
 
 Output:
