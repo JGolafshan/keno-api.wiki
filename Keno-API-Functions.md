@@ -63,7 +63,7 @@ Retrieves MegaMillions(leveraged) and Regular jackpots
 ~~~
 app = keno_app.KenoAPI("NSW")
 jackpot = app.jackpot()
-print(app.jackpot())
+print(jackpot)
 ~~~
 
 Output:
@@ -84,7 +84,7 @@ Retrieves the trending numbers
 ~~~
 app = keno_app.KenoAPI("NSW")
 hot_cold = app.hot_cold()
-print(app.hot_cold())
+print(hot_cold)
 ~~~
 
 Output:
