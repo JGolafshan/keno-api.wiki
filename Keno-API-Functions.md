@@ -62,34 +62,38 @@ Output:
 Retrieves MegaMillions(leveraged) and Regular jackpots
 ~~~
 app = keno_app.KenoAPI("NSW")
+jackpot = app.jackpot()
 print(app.jackpot())
 ~~~
 
 Output:
 ~~~
-{'leveraged': {'eight_spot': '83293.44',
-               'nine_spot': '598817.03',
-               'seven_spot': '13850.42',
-               'ten_spot': '6688700.77'},
- 'regular': {'eight_spot': '36295.28',
-             'nine_spot': '409614.63',
-             'seven_spot': '8581.76',
-             'ten_spot': '1182995.75'},
- 'state': 'NSW'}
+{'_self': 'https://api-info-nsw.keno.com.au/v2/info/jackpots?jurisdiction=NSW',
+ '_type': 'application/vnd.tabcorp.keno.jackpots',
+ 'jackpots_eight-spot-mm_base': '81626.82',
+ 'jackpots_eight-spot_base': '27231.76',
+ 'jackpots_nine-spot-mm_base': '795768.09',
+ 'jackpots_nine-spot_base': '127396.47',
+ 'jackpots_seven-spot-mm_base': '12000.08',
+ 'jackpots_seven-spot_base': '7050.23',
+ 'jackpots_ten-spot-mm_base': '5457318.72',
+ 'jackpots_ten-spot_base': '1037250.45'}
 ~~~
 ## Hot and Cold Numbers
 Retrieves the trending numbers 
 ~~~
 app = keno_app.KenoAPI("NSW")
+hot_cold = app.hot_cold()
 print(app.hot_cold())
 ~~~
 
 Output:
 ~~~
-{'cold': [35, 64, 38, 41, 58, 37, 80, 54, 16, 18],
- 'hot': [29, 5, 74, 57, 53, 72, 7, 45, 31, 47],
- 'last_updated': 98,
- 'state': 'NSW'}
+{'_href': ' https://api-info-nsw.keno.com.au/v2/info/hotcold?jurisdiction=NSW',
+ '_type': 'application/vnd.tabcorp.keno.hotcold',
+ 'coldNumbers': [28, 32, 42, 43, 62, 36, 45, 65, 19, 9],
+ 'hotNumbers': [78, 16, 57, 56, 31, 6, 68, 26, 20, 15],
+ 'secondsSinceLastReceived': 58}
 ~~~
 
 ## Historical Draws
