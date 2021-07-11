@@ -32,7 +32,8 @@ Output:
 Retrieves data from the current draw 
 ~~~
 app = keno_app.KenoAPI("NSW")
-print(app.live_draw())
+live_draw = app.live_draw()
+print(live_draw)
 ~~~
 
 Output:
