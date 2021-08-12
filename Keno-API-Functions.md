@@ -96,3 +96,24 @@ Output:
  'secondsSinceLastReceived': 58}
 ~~~
 
+## Trending
+Retrieves the data for the last 8 games
+~~~
+app = keno_app.KenoAPI("NSW")
+trending = app.trending()
+print(trending)
+~~~
+
+Output (only has one game shown for readability):
+~~~
+'_type': 'application/vnd.tabcorp.keno.collection;content=application/vnd.tabcorp.keno.game.complete',
+ 'items': [{'_type': 'application/vnd.tabcorp.keno.game.complete',
+            'closed': '2021-08-12T00:36:00.258Z',
+            'draw': [33, 6, 34, 27, 23, 77, 52, 65, 31, 56, 7, 44, 20, 10, 18, 64, 29, 11, 21, 60],
+            'game-number': 444,
+            'variants': {'bonus': 'reg',
+                         'heads-or-tails': {'heads': 12,
+                                            'result': 'heads',
+                                            'tails': 8},
+                         'roulette': '20'}},
+~~~
