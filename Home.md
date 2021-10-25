@@ -1,7 +1,7 @@
 # Welcome to the KenoAPI wiki!
 
-## External links
-## Reference
-## For Documentation Authors
-## For Developers
-## For maintainers
+### External links
+### Reference
+### For Documentation Authors
+### For Developers
+### For maintainers
