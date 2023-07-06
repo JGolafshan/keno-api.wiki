@@ -1,33 +1,3 @@
-## Game Status
-Retrieves information about the current and next game
-
-~~~
-app = keno_app.KenoAPI("NSW")
-game_status = app.game_status()
-print(game_status)
-~~~
-
-Output:
-~~~
-{'_self': 'https://api-info-nsw.keno.com.au/v2/games/kds?jurisdiction=NSW',
- '_type': 'application/vnd.tabcorp.keno.kds',
- 'current__type': 'application/vnd.tabcorp.keno.game.complete',
- 'current_closed': '2021-07-11T02:01:20.346Z',
- 'current_draw': [19, 37, 20, 32, 51, 75, 48, 56, 47, 71, 45, 12, 39, 5, 2, 67, 28, 53, 21, 59],
- 'current_game-number': 630,
- 'current_receivedCompleteAt': '2021-07-11T02:02:21.717Z',
- 'current_variants_bonus': 'x3',
- 'current_variants_heads-or-tails_heads': 10,
- 'current_variants_heads-or-tails_result': 'evens',
- 'current_variants_heads-or-tails_tails': 10,
- 'current_variants_roulette': '19',
- 'selling__type': 'application/vnd.tabcorp.keno.game.selling',
- 'selling_closing': '2021-07-11T02:04:00.346Z',
- 'selling_game-number': 631,
- 'selling_opened': '2021-07-11T02:01:20.346Z',
- 'selling_receivedSellingAt': '2021-07-11T02:01:20.346Z'}
-~~~
-
 ## Live Draw
 Retrieves data from the current draw 
 ~~~
@@ -38,25 +8,35 @@ print(live_draw)
 
 Output:
 ~~~
-{'_self': 'https://api-info-nsw.keno.com.au/v2/games/kds?jurisdiction=NSW',
- '_type': 'application/vnd.tabcorp.keno.kds',
- 'current__type': 'application/vnd.tabcorp.keno.game.complete',
- 'current_closed': '2021-07-11T02:06:40.324Z',
- 'current_draw': [33, 6, 34, 27, 23, 77, 52, 65, 31, 56, 7, 44, 20, 10, 18, 64, 29, 11, 21, 60],
- 'current_game-number': 632,
- 'current_receivedCompleteAt': '2021-07-11T02:07:41.695Z',
- 'current_variants_bonus': 'reg',
- 'current_variants_heads-or-tails_heads': 9,
- 'current_variants_heads-or-tails_result': 'tails',
- 'current_variants_heads-or-tails_tails': 11,
- 'current_variants_roulette': '35',
- 'selling__type': 'application/vnd.tabcorp.keno.game.selling',
- 'selling_closing': '2021-07-11T02:09:20.324Z',
- 'selling_game-number': 633,
- 'selling_opened': '2021-07-11T02:06:40.324Z',
- 'selling_receivedSellingAt': '2021-07-11T02:06:40.324Z'}
+{'game-number': 2, 'closed': '2023-07-06T06:01:20.096Z', 
+'draw': [22, 69, 53, 46, 78, 6, 54, 57, 33, 4, 43, 45, 80, 2, 26, 41, 35, 49, 30, 37], 
+'variants_heads-or-tails_result': 'tails', 
+'variants_heads-or-tails_heads': 9, 
+'variants_heads-or-tails_tails': 11, 
+'variants_roulette': '22', 
+'variants_bonus': 'x2', 
+'receivedCompleteAt': '2023-07-06T06:02:21.637Z', 
+'_type': 'application/vnd.tabcorp.keno.game.complete'}
+
 ~~~
 
+## Next Draw
+Retrieves information the next game
+
+~~~
+app = keno_app.KenoAPI("NSW")
+next_draw = app.next_draw
+print(next_draw)
+~~~
+
+Output:
+~~~
+{_type': 'application/vnd.tabcorp.keno.game.selling',
+ 'closing': '2023-07-06T06:04:00.096Z',
+ 'game-number': 3,
+ 'opened': '2023-07-06T06:01:20.096Z',
+ 'receivedSellingAt': '2023-07-06T06:01:20.096Z'}
+~~~
 
 ## Jackpot
 Retrieves MegaMillions(leveraged) and Regular jackpots
