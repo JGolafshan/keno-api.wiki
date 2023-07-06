@@ -4,7 +4,7 @@ The goal of the Keno-API is to be able to retrieve data from the Keno website
 The main features are:
 * Real-time Data
   * Monitor Draws in real-time
-  * Game Status
+  * Game Status - Feature not supported 
   * Jackpot's
   * Hot And Cold Numbers
 * Retrieve Historical Draws
@@ -78,6 +78,4 @@ Where:
 * start_date: which date you would like to get the games from
 * page_size: how many games are on each page
 * page_number: if you page size is less than the total draws the games will be split amount multiple pages
-
-
 
