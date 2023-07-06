@@ -109,5 +109,14 @@ print(historical)
 
 #### Output (only has one game shown for readability):
 ~~~
-[{'_type': 'application/vnd.tabcorp.keno.game.complete', 'closed': '2023-05-04T00:01:20.951Z', 'game_number': 737, 'draw-1': 32, 'draw-2': 76, 'draw-3': 35, 'draw-4': 40, 'draw-5': 34, 'draw-6': 7, 'draw-7': 63, 'draw-8': 62, 'draw-9': 6, 'draw-10': 50, 'draw-11': 61, 'draw-12': 45, 'draw-13': 41, 'draw-14': 14, 'draw-15': 44, 'draw-16': 23, 'draw-17': 29, 'draw-18': 59, 'draw-19': 46, 'draw-20': 21, 'heads-or-tails-results': 'evens', 'heads-or-tails-heads': 10, 'heads-or-tails-tails': 10, 'roulette': '32', 'bonus': 'reg'}, ...,]
+[{'_type': 'application/vnd.tabcorp.keno.game.complete', 
+'closed': '2023-05-04T00:01:20.951Z', 'game_number': 737, 
+'draw-1': 32, 'draw-2': 76, 'draw-3': 35, 'draw-4': 40, 'draw-5': 34, 'draw-6': 7, 'draw-7': 63, 'draw-8': 62, 'draw-9': 6, 'draw-10': 50, 
+'draw-11': 61, 'draw-12': 45, 'draw-13': 41, 'draw-14': 14, 'draw-15': 44, 'draw-16': 23, 'draw-17': 29, 'draw-18': 59, 'draw-19': 46, 'draw-20': 21, 
+'heads-or-tails-results': 'evens', 
+'heads-or-tails-heads': 10,
+'heads-or-tails-tails': 10, 
+'roulette': '32', 
+'bonus': 'reg'}, 
+...,]
 ~~~
