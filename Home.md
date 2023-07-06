@@ -11,4 +11,4 @@
 * [Jackpot](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#jackpot)
 * [Hot and Cold Numbers](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#hot-and-cold-numbers)
 * [Trending](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#trending)
-* (No fully Implemented ) [Historical Draws](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#historical-draws)
+* [History](https://github.com/JGolafshan/KenoAPI/wiki/Keno-API-Functions#historical-draws)
