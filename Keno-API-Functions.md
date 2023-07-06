@@ -97,3 +97,6 @@ Output (only has one game shown for readability):
                                             'tails': 8},
                          'roulette': '20'}},
 ~~~
+
+
+## Historical Draws
