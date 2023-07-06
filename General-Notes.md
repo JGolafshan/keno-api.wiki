@@ -34,3 +34,50 @@ Output:
  'hotNumbers': [78, 16, 57, 56, 31, 68, 61, 6, 26, 15],
  'secondsSinceLastReceived': 20}
 ~~~
+
+## API Endpoints
+### Base URL
+The Base url is: "https://api-info-{state}.keno.com.au"
+Where state can take 7 values "ACT", "NSW", "QLD", "VIC", "WA", "NT", "SA", "TAS" 
+
+### Live Draw And Next Draw
+the URL is 
+~~~ 
+/v2/games/kds
+~~~
+With no addional parmeters 
+
+### Jackpot
+the URL is 
+~~~ 
+/v2/info/jackpots
+~~~
+With no addional parmeters 
+
+### Hot and Cold Numbers
+~~~ 
+/v2/info/hotCold
+~~~
+With no addional parmeters 
+
+### Trends
+the URL is 
+~~~ 
+/v2/info/trends
+~~~
+With no addional parmeters
+
+### History
+the URL is 
+~~~ 
+/v2/info/history&starting_game_number={initial_draw}&number_of_games={total_draws}"&date={start_date}&page_size={page_size}&page_number={page_number}
+~~~
+Where:
+* initial_draw: the first game number
+* total_draws: how many games you want to select
+* start_date: which date you would like to get the games from
+* page_size: how many games are on each page
+* page_number: if you page size is less than the total draws the games will be split amount multiple pages
+
+
+
