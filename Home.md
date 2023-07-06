@@ -3,7 +3,6 @@
 ### Generial Infomation
 * [Getting Started](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#getting-started)
 * [Example](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#example)
-* [Dev Notes](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#dev-notes)
 * [API Endpoints](https://github.com/JGolafshan/KenoAPI/wiki/General-Notes#api-endpoints)
 
 ### API Functions
